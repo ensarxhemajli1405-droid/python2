@@ -5,4 +5,4 @@ for s_name in emrat:
     sentence='hello world'
     for character in sentence:
         if character.isalpha():
-            print(character)
+            print(character) 
